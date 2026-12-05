@@ -6,5 +6,3 @@ random ahh person.<br>loves synths.<br>loves toying w/ his pc.<br>that's all.
 
 # stats lol xx:
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=purinsu14&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
